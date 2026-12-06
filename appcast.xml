@@ -6,6 +6,14 @@
     <description>Signed updates for Glide3</description>
     <language>en</language>
     <item>
+      <title>3.8.5</title>
+      <pubDate>Sun, 06 Dec 2026 06:45:05 +0000</pubDate>
+      <sparkle:version>30805</sparkle:version>
+      <sparkle:shortVersionString>3.8.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/zhangqiaoran/glide33/releases/download/v3.8.5/Glide3-3.8.5.dmg" sparkle:edSignature="NEwPopUtFxlLOeYMQoc35pIX1kuJaYRAo0W6ThPig75AP0fLJcVXzl0jGD87LhN/8mLaCr3gmYi9bFAxmE7NDg==" length="20718836" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>3.8.0</title>
       <pubDate>Mon, 30 Nov 2026 04:10:30 +0000</pubDate>
       <sparkle:version>30800</sparkle:version>
